@@ -1,0 +1,230 @@
+
+/* ======= ESTILO MODERNO VERMELHO — SAÚDE SEM MISTÉRIO ======= */
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Lora:wght@400;600&display=swap');
+
+:root {
+  --cor-principal: #e63946; /* Vermelho vibrante */
+  --cor-secundaria: #fff5f5; /* Fundo suave rosado */
+  --cor-destaque: #ff6b6b; /* Vermelho claro para botões e hover */
+  --texto: #2b2b2b;
+  --cinza-claro: #f1f1f1;
+  --branco: #ffffff;
+}
+
+/* ======= GERAL ======= */
+
+body {
+  font-family: "Lora", serif;
+  background-color: var(--cor-secundaria);
+  color: var(--texto);
+  margin: 0;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+}
+
+/* ======= NAVBAR ======= */
+
+nav {
+  background-color: var(--cor-principal);
+  color: var(--branco);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: var(--cinza-claro);
+  transform: scale(1.05);
+}
+
+/* ======= HEADER ======= */
+
+header {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #e63946, #ff7675);
+  color: var(--branco);
+  position: relative;
+  overflow: hidden;
+}
+
+header h1 {
+  font-family: "Abril Fatface", cursive;
+  font-size: 2.8em;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+header img {
+  max-width: 90%;
+  border-radius: 20px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease;
+}
+
+header img:hover {
+  transform: scale(1.02);
+}
+
+/* ======= SEÇÕES ======= */
+
+section {
+  padding: 60px 12%;
+}
+
+section h2 {
+  font-family: "Abril Fatface", cursive;
+  color: var(--cor-principal);
+  font-size: 2.3em;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--cor-principal);
+  margin: 12px auto 0;
+  border-radius: 5px;
+}
+
+section div {
+  background-color: var(--branco);
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 35px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+section div img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+section p {
+  font-size: 1.05em;
+}
+
+/* ======= BOTÃO ======= */
+
+.botao {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 30px;
+  background-color: var(--cor-principal);
+  color: var(--branco);
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao:hover {
+  background-color: var(--cor-destaque);
+  transform: translateY(-2px);
+}
+
+/* ======= QUIZ ======= */
+
+#quizz div {
+  border-left: 5px solid var(--cor-principal);
+}
+
+#respostas-quizz div {
+  border-left: 5px solid var(--cor-destaque);
+}
+
+/* ======= FOOTER ======= */
+
+footer {
+  background-color: var(--cor-principal);
+  color: var(--branco);
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.95em;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.15);
+}
+
+footer a {
+  color: var(--branco);
+  text-decoration: underline;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: var(--cinza-claro);
+}
+
+/* ======= ROLAGEM SUAVE ======= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ======= RESPONSIVIDADE ======= */
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 2em;
+  }
+
+  section {
+    padding: 40px 8%;
+  }
+/* Redimensionar todas as imagens do site */
+img {
+    max-width: 60%;  /* Ajuste o valor: 60% = menor, 80% = um pouco maior */
+    height: auto;    /* Mantém a proporção original */
+    display: block;  /* Centraliza mais fácil */
+    margin: 0 auto;  /* Centraliza horizontalmente */
+    border-radius: 10px; /* (opcional) deixa as bordas suaves */
+}
+
